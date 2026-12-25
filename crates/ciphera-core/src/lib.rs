@@ -311,7 +311,7 @@ pub struct AuditLogItem {
     pub created_at: String,
 }
 
-/// ViaLivre API standard error payload format
+/// Standard API error payload format
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ApiErrorResponse {
     pub message: String,
